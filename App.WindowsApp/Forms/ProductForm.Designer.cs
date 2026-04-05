@@ -70,59 +70,60 @@
             tableLayoutPanel1.Controls.Add(txtId, 1, 5);
             tableLayoutPanel1.Dock = DockStyle.Top;
             tableLayoutPanel1.Location = new Point(0, 0);
+            tableLayoutPanel1.Margin = new Padding(3, 2, 3, 2);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 6;
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
-            tableLayoutPanel1.Size = new Size(800, 283);
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+            tableLayoutPanel1.Size = new Size(700, 212);
             tableLayoutPanel1.TabIndex = 0;
             // 
             // lblCategory
             // 
             lblCategory.AutoSize = true;
-            lblCategory.Location = new Point(3, 50);
+            lblCategory.Location = new Point(3, 38);
             lblCategory.Name = "lblCategory";
-            lblCategory.Size = new Size(69, 20);
+            lblCategory.Size = new Size(55, 15);
             lblCategory.TabIndex = 7;
             lblCategory.Text = "Category";
             // 
             // lblPrice
             // 
             lblPrice.AutoSize = true;
-            lblPrice.Location = new Point(3, 100);
+            lblPrice.Location = new Point(3, 76);
             lblPrice.Name = "lblPrice";
-            lblPrice.Size = new Size(41, 20);
+            lblPrice.Size = new Size(33, 15);
             lblPrice.TabIndex = 8;
             lblPrice.Text = "Price";
             // 
             // lblStock
             // 
             lblStock.AutoSize = true;
-            lblStock.Location = new Point(3, 150);
+            lblStock.Location = new Point(3, 114);
             lblStock.Name = "lblStock";
-            lblStock.Size = new Size(45, 20);
+            lblStock.Size = new Size(36, 15);
             lblStock.TabIndex = 9;
             lblStock.Text = "Stock";
             // 
             // lblStatus
             // 
             lblStatus.AutoSize = true;
-            lblStatus.Location = new Point(3, 200);
+            lblStatus.Location = new Point(3, 152);
             lblStatus.Name = "lblStatus";
-            lblStatus.Size = new Size(49, 20);
+            lblStatus.Size = new Size(39, 15);
             lblStatus.TabIndex = 10;
             lblStatus.Text = "Status";
             // 
             // lblId
             // 
             lblId.AutoSize = true;
-            lblId.Location = new Point(3, 250);
+            lblId.Location = new Point(3, 190);
             lblId.Name = "lblId";
-            lblId.Size = new Size(24, 20);
+            lblId.Size = new Size(18, 15);
             lblId.TabIndex = 11;
             lblId.Text = "ID";
             // 
@@ -131,59 +132,65 @@
             lblName.AutoSize = true;
             lblName.Location = new Point(3, 0);
             lblName.Name = "lblName";
-            lblName.Size = new Size(49, 20);
+            lblName.Size = new Size(39, 15);
             lblName.TabIndex = 6;
             lblName.Text = "Name";
             // 
             // txtName
             // 
             txtName.Dock = DockStyle.Fill;
-            txtName.Location = new Point(163, 3);
+            txtName.Location = new Point(143, 2);
+            txtName.Margin = new Padding(3, 2, 3, 2);
             txtName.Name = "txtName";
-            txtName.Size = new Size(634, 27);
+            txtName.Size = new Size(554, 23);
             txtName.TabIndex = 0;
             // 
             // cmbCategory
             // 
             cmbCategory.Dock = DockStyle.Fill;
             cmbCategory.FormattingEnabled = true;
-            cmbCategory.Location = new Point(163, 53);
+            cmbCategory.Location = new Point(143, 40);
+            cmbCategory.Margin = new Padding(3, 2, 3, 2);
             cmbCategory.Name = "cmbCategory";
-            cmbCategory.Size = new Size(634, 28);
+            cmbCategory.Size = new Size(554, 23);
             cmbCategory.TabIndex = 1;
             // 
             // numPrice
             // 
             numPrice.Dock = DockStyle.Fill;
-            numPrice.Location = new Point(163, 103);
+            numPrice.Location = new Point(143, 78);
+            numPrice.Margin = new Padding(3, 2, 3, 2);
             numPrice.Name = "numPrice";
-            numPrice.Size = new Size(634, 27);
+            numPrice.Size = new Size(554, 23);
             numPrice.TabIndex = 2;
             // 
             // numStock
             // 
             numStock.Dock = DockStyle.Fill;
-            numStock.Location = new Point(163, 153);
+            numStock.Location = new Point(143, 116);
+            numStock.Margin = new Padding(3, 2, 3, 2);
             numStock.Name = "numStock";
-            numStock.Size = new Size(634, 27);
+            numStock.Size = new Size(554, 23);
             numStock.TabIndex = 3;
             // 
             // cmbStatus
             // 
             cmbStatus.Dock = DockStyle.Fill;
             cmbStatus.FormattingEnabled = true;
-            cmbStatus.Location = new Point(163, 203);
+            cmbStatus.Location = new Point(143, 154);
+            cmbStatus.Margin = new Padding(3, 2, 3, 2);
             cmbStatus.Name = "cmbStatus";
-            cmbStatus.Size = new Size(634, 28);
+            cmbStatus.Size = new Size(554, 23);
             cmbStatus.TabIndex = 4;
             // 
             // txtId
             // 
             txtId.Dock = DockStyle.Fill;
-            txtId.Location = new Point(163, 253);
+            txtId.Location = new Point(143, 192);
+            txtId.Margin = new Padding(3, 2, 3, 2);
             txtId.Name = "txtId";
             txtId.ReadOnly = true;
-            txtId.Size = new Size(634, 27);
+            txtId.Size = new Size(554, 23);
             txtId.TabIndex = 5;
             // 
             // flowLayoutPanel1
@@ -192,9 +199,10 @@
             flowLayoutPanel1.Controls.Add(btnSave);
             flowLayoutPanel1.Dock = DockStyle.Bottom;
             flowLayoutPanel1.FlowDirection = FlowDirection.RightToLeft;
-            flowLayoutPanel1.Location = new Point(0, 325);
+            flowLayoutPanel1.Location = new Point(0, 244);
+            flowLayoutPanel1.Margin = new Padding(3, 2, 3, 2);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(800, 125);
+            flowLayoutPanel1.Size = new Size(700, 94);
             flowLayoutPanel1.TabIndex = 1;
             // 
             // btnCancel
@@ -202,11 +210,11 @@
             btnCancel.AutoSize = true;
             btnCancel.Image = (Image)resources.GetObject("btnCancel.Image");
             btnCancel.ImageAlign = ContentAlignment.MiddleLeft;
-            btnCancel.Location = new Point(697, 9);
-            btnCancel.Margin = new Padding(9);
+            btnCancel.Location = new Point(610, 7);
+            btnCancel.Margin = new Padding(8, 7, 8, 7);
             btnCancel.Name = "btnCancel";
-            btnCancel.Padding = new Padding(3);
-            btnCancel.Size = new Size(94, 36);
+            btnCancel.Padding = new Padding(3, 2, 3, 2);
+            btnCancel.Size = new Size(82, 34);
             btnCancel.TabIndex = 1;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = true;
@@ -217,11 +225,11 @@
             btnSave.AutoSize = true;
             btnSave.Image = (Image)resources.GetObject("btnSave.Image");
             btnSave.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSave.Location = new Point(585, 9);
-            btnSave.Margin = new Padding(9);
+            btnSave.Location = new Point(512, 7);
+            btnSave.Margin = new Padding(8, 7, 8, 7);
             btnSave.Name = "btnSave";
-            btnSave.Padding = new Padding(3);
-            btnSave.Size = new Size(94, 36);
+            btnSave.Padding = new Padding(3, 2, 3, 2);
+            btnSave.Size = new Size(82, 34);
             btnSave.TabIndex = 0;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = true;
@@ -229,11 +237,12 @@
             // 
             // ProductForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(700, 338);
             Controls.Add(flowLayoutPanel1);
             Controls.Add(tableLayoutPanel1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "ProductForm";
             StartPosition = FormStartPosition.CenterParent;
             Text = "ProductForm";

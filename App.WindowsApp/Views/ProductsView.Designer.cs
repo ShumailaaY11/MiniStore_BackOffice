@@ -73,14 +73,13 @@
             tblProducts.Controls.Add(pnlGrid, 0, 2);
             tblProducts.Dock = DockStyle.Fill;
             tblProducts.Location = new Point(0, 0);
-            tblProducts.Margin = new Padding(3, 4, 3, 4);
             tblProducts.Name = "tblProducts";
-            tblProducts.Padding = new Padding(16, 20, 16, 20);
+            tblProducts.Padding = new Padding(14, 15, 14, 15);
             tblProducts.RowCount = 3;
-            tblProducts.RowStyles.Add(new RowStyle(SizeType.Absolute, 70F));
-            tblProducts.RowStyles.Add(new RowStyle(SizeType.Absolute, 105F));
+            tblProducts.RowStyles.Add(new RowStyle(SizeType.Absolute, 52F));
+            tblProducts.RowStyles.Add(new RowStyle(SizeType.Absolute, 79F));
             tblProducts.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tblProducts.Size = new Size(880, 826);
+            tblProducts.Size = new Size(770, 620);
             tblProducts.TabIndex = 0;
             // 
             // pnlToolbar
@@ -88,10 +87,9 @@
             pnlToolbar.Controls.Add(tsProducts);
             pnlToolbar.Dock = DockStyle.Fill;
             pnlToolbar.Font = new Font("Segoe UI", 7.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            pnlToolbar.Location = new Point(19, 24);
-            pnlToolbar.Margin = new Padding(3, 4, 3, 4);
+            pnlToolbar.Location = new Point(17, 18);
             pnlToolbar.Name = "pnlToolbar";
-            pnlToolbar.Size = new Size(842, 62);
+            pnlToolbar.Size = new Size(736, 46);
             pnlToolbar.TabIndex = 0;
             // 
             // tsProducts
@@ -102,7 +100,7 @@
             tsProducts.Items.AddRange(new ToolStripItem[] { tsbAdd, tsbEdit, tsbView, tsbDelete, toolStripSeparator1, tsbRefresh });
             tsProducts.Location = new Point(0, 0);
             tsProducts.Name = "tsProducts";
-            tsProducts.Size = new Size(842, 62);
+            tsProducts.Size = new Size(736, 46);
             tsProducts.TabIndex = 0;
             tsProducts.Text = "toolStrip1";
             // 
@@ -111,7 +109,7 @@
             tsbAdd.Image = (Image)resources.GetObject("tsbAdd.Image");
             tsbAdd.ImageTransparentColor = Color.Magenta;
             tsbAdd.Name = "tsbAdd";
-            tsbAdd.Size = new Size(61, 59);
+            tsbAdd.Size = new Size(53, 43);
             tsbAdd.Text = "Add";
             tsbAdd.Click += tsbAdd_Click;
             // 
@@ -120,7 +118,7 @@
             tsbEdit.Image = (Image)resources.GetObject("tsbEdit.Image");
             tsbEdit.ImageTransparentColor = Color.Magenta;
             tsbEdit.Name = "tsbEdit";
-            tsbEdit.Size = new Size(59, 59);
+            tsbEdit.Size = new Size(51, 43);
             tsbEdit.Text = "Edit";
             tsbEdit.Click += tsbEdit_Click;
             // 
@@ -129,7 +127,7 @@
             tsbView.Image = (Image)resources.GetObject("tsbView.Image");
             tsbView.ImageTransparentColor = Color.Magenta;
             tsbView.Name = "tsbView";
-            tsbView.Size = new Size(65, 59);
+            tsbView.Size = new Size(56, 43);
             tsbView.Text = "View";
             tsbView.Click += tsbView_Click;
             // 
@@ -138,31 +136,30 @@
             tsbDelete.Image = (Image)resources.GetObject("tsbDelete.Image");
             tsbDelete.ImageTransparentColor = Color.Magenta;
             tsbDelete.Name = "tsbDelete";
-            tsbDelete.Size = new Size(77, 59);
+            tsbDelete.Size = new Size(64, 43);
             tsbDelete.Text = "Delete";
             // 
             // toolStripSeparator1
             // 
             toolStripSeparator1.Name = "toolStripSeparator1";
-            toolStripSeparator1.Size = new Size(6, 62);
+            toolStripSeparator1.Size = new Size(6, 46);
             // 
             // tsbRefresh
             // 
             tsbRefresh.Image = (Image)resources.GetObject("tsbRefresh.Image");
             tsbRefresh.ImageTransparentColor = Color.Magenta;
             tsbRefresh.Name = "tsbRefresh";
-            tsbRefresh.Size = new Size(82, 59);
+            tsbRefresh.Size = new Size(70, 43);
             tsbRefresh.Text = "Refresh";
             // 
             // pnlFilters
             // 
             pnlFilters.Controls.Add(tblFilters);
             pnlFilters.Dock = DockStyle.Fill;
-            pnlFilters.Location = new Point(19, 94);
-            pnlFilters.Margin = new Padding(3, 4, 3, 4);
+            pnlFilters.Location = new Point(17, 70);
             pnlFilters.Name = "pnlFilters";
-            pnlFilters.Padding = new Padding(12);
-            pnlFilters.Size = new Size(842, 97);
+            pnlFilters.Padding = new Padding(10, 9, 10, 9);
+            pnlFilters.Size = new Size(736, 73);
             pnlFilters.TabIndex = 1;
             // 
             // tblFilters
@@ -180,13 +177,12 @@
             tblFilters.Controls.Add(cmbStockStatus, 2, 1);
             tblFilters.Controls.Add(cmbCategory, 1, 1);
             tblFilters.Dock = DockStyle.Fill;
-            tblFilters.Location = new Point(12, 12);
-            tblFilters.Margin = new Padding(3, 4, 3, 4);
+            tblFilters.Location = new Point(10, 9);
             tblFilters.Name = "tblFilters";
             tblFilters.RowCount = 2;
             tblFilters.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
             tblFilters.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tblFilters.Size = new Size(818, 73);
+            tblFilters.Size = new Size(716, 55);
             tblFilters.TabIndex = 0;
             // 
             // lblStockStatus
@@ -194,9 +190,9 @@
             lblStockStatus.AutoSize = true;
             lblStockStatus.Dock = DockStyle.Fill;
             lblStockStatus.ForeColor = Color.FromArgb(102, 102, 110);
-            lblStockStatus.Location = new Point(575, 1);
+            lblStockStatus.Location = new Point(503, 1);
             lblStockStatus.Name = "lblStockStatus";
-            lblStockStatus.Size = new Size(239, 35);
+            lblStockStatus.Size = new Size(209, 26);
             lblStockStatus.TabIndex = 2;
             lblStockStatus.Text = "Stock Status";
             // 
@@ -205,9 +201,9 @@
             lblCategory.AutoSize = true;
             lblCategory.Dock = DockStyle.Fill;
             lblCategory.ForeColor = Color.FromArgb(102, 102, 110);
-            lblCategory.Location = new Point(330, 1);
+            lblCategory.Location = new Point(289, 1);
             lblCategory.Name = "lblCategory";
-            lblCategory.Size = new Size(238, 35);
+            lblCategory.Size = new Size(207, 26);
             lblCategory.TabIndex = 1;
             lblCategory.Text = "Category";
             // 
@@ -218,17 +214,16 @@
             lblSearch.ForeColor = Color.FromArgb(102, 102, 110);
             lblSearch.Location = new Point(4, 1);
             lblSearch.Name = "lblSearch";
-            lblSearch.Size = new Size(319, 35);
+            lblSearch.Size = new Size(278, 26);
             lblSearch.TabIndex = 0;
             lblSearch.Text = "Search";
             // 
             // txbSearch
             // 
             txbSearch.Dock = DockStyle.Fill;
-            txbSearch.Location = new Point(4, 41);
-            txbSearch.Margin = new Padding(3, 4, 3, 4);
+            txbSearch.Location = new Point(4, 31);
             txbSearch.Name = "txbSearch";
-            txbSearch.Size = new Size(319, 27);
+            txbSearch.Size = new Size(278, 23);
             txbSearch.TabIndex = 3;
             txbSearch.TextChanged += txbSearch_TextChanged;
             // 
@@ -236,10 +231,9 @@
             // 
             cmbStockStatus.Dock = DockStyle.Fill;
             cmbStockStatus.FormattingEnabled = true;
-            cmbStockStatus.Location = new Point(575, 41);
-            cmbStockStatus.Margin = new Padding(3, 4, 3, 4);
+            cmbStockStatus.Location = new Point(503, 31);
             cmbStockStatus.Name = "cmbStockStatus";
-            cmbStockStatus.Size = new Size(239, 28);
+            cmbStockStatus.Size = new Size(209, 23);
             cmbStockStatus.TabIndex = 5;
             cmbStockStatus.SelectedIndexChanged += cmbStockStatus_SelectedIndexChanged;
             // 
@@ -247,10 +241,9 @@
             // 
             cmbCategory.Dock = DockStyle.Fill;
             cmbCategory.FormattingEnabled = true;
-            cmbCategory.Location = new Point(330, 41);
-            cmbCategory.Margin = new Padding(3, 4, 3, 4);
+            cmbCategory.Location = new Point(289, 31);
             cmbCategory.Name = "cmbCategory";
-            cmbCategory.Size = new Size(238, 28);
+            cmbCategory.Size = new Size(207, 23);
             cmbCategory.TabIndex = 4;
             cmbCategory.SelectedIndexChanged += cmbCategory_SelectedIndexChanged;
             // 
@@ -258,11 +251,10 @@
             // 
             pnlGrid.Controls.Add(dgvProducts);
             pnlGrid.Dock = DockStyle.Fill;
-            pnlGrid.Location = new Point(19, 199);
-            pnlGrid.Margin = new Padding(3, 4, 3, 4);
+            pnlGrid.Location = new Point(17, 149);
             pnlGrid.Name = "pnlGrid";
-            pnlGrid.Padding = new Padding(12, 15, 12, 15);
-            pnlGrid.Size = new Size(842, 603);
+            pnlGrid.Padding = new Padding(10, 11, 10, 11);
+            pnlGrid.Size = new Size(736, 453);
             pnlGrid.TabIndex = 2;
             // 
             // dgvProducts
@@ -271,8 +263,7 @@
             dgvProducts.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvProducts.Columns.AddRange(new DataGridViewColumn[] { colId, colName, colCategory, colPrice, colStock, colStatus });
             dgvProducts.Dock = DockStyle.Fill;
-            dgvProducts.Location = new Point(12, 15);
-            dgvProducts.Margin = new Padding(3, 4, 3, 4);
+            dgvProducts.Location = new Point(10, 11);
             dgvProducts.MultiSelect = false;
             dgvProducts.Name = "dgvProducts";
             dgvProducts.ReadOnly = true;
@@ -280,7 +271,7 @@
             dgvProducts.RowHeadersWidth = 51;
             dgvProducts.RowTemplate.Height = 24;
             dgvProducts.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvProducts.Size = new Size(818, 573);
+            dgvProducts.Size = new Size(716, 431);
             dgvProducts.TabIndex = 0;
             // 
             // colId
@@ -333,12 +324,11 @@
             // 
             // ProductsView
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(tblProducts);
-            Margin = new Padding(3, 4, 3, 4);
             Name = "ProductsView";
-            Size = new Size(880, 826);
+            Size = new Size(770, 620);
             Load += ProductsView_Load;
             tblProducts.ResumeLayout(false);
             pnlToolbar.ResumeLayout(false);
